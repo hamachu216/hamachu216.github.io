@@ -1,5 +1,5 @@
 ---
-title: "ポスター: 骨格推定を用いたバドミントンのスマッシュフォーム改善アプリの実装"
+title: "骨格推定を用いたバドミントンのスマッシュフォーム改善アプリの実装"
 collection: publications
 category: domestic
 permalink: /publication/2023-03-06-poster-badminton-smash-form-bti3
